@@ -390,7 +390,7 @@ export default function StudyGuide() {
       lineHeight: 1.6, minHeight: "100vh",
     }}>
       <header style={{ marginBottom: 40, borderBottom: `2px solid ${C.text}`, paddingBottom: 14 }}>
-        <h1 style={{ fontFamily: "'Georgia', serif", fontWeight: 700, fontSize: 26, letterSpacing: -0.5, margin: 0 }}>
+        <h1 style={{ fontFamily: "'Georgia', serif", fontWeight: 700, fontSize: 26, letterSpacing: -0.5, margin: 0, color: "black" }}>
           Chemistry Final — Study Guide
         </h1>
         <p style={{ color: C.muted, fontSize: 13, marginTop: 4 }}>

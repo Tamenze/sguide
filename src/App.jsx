@@ -15,7 +15,7 @@ const SECTIONS = [
   {
     title: "Atomic Structure & Units",
     entries: [
-      { title: "Protons, neutrons, electrons", body: "Atomic number (Z) = protons = defines the element. Neutral atom: e⁻ = p⁺. Ion: e⁻ = p⁺ − charge. Mass number = p + n. Atomic mass on table = weighted average of isotopes. Isotopes = same protons, different neutrons.",
+      { title: "Protons, neutrons, electrons", body: "Atomic number (Z) = protons = defines the element.\nNeutral atom: e⁻ = p⁺.\nIon: e⁻ = p⁺ − charge.\nMass number = p + n.\nAtomic mass on table = weighted average of isotopes.\nIsotopes = same protons, different neutrons.",
         svg: `<svg viewBox="0 0 540 130" xmlns="http://www.w3.org/2000/svg">
           <rect x="0" y="0" width="540" height="28" rx="6" fill="${C.purpleL}" stroke="${C.purple}" stroke-width="0.5"/>
           <text x="14" y="19" font-size="11" fill="${C.purpleD}"><tspan font-weight="500">Protons (p⁺):</tspan> atomic number Z. Defines the element. Can never change.</text>
@@ -26,7 +26,7 @@ const SECTIONS = [
           <rect x="0" y="102" width="540" height="24" rx="6" fill="${C.amberL}" stroke="${C.amber}" stroke-width="0.5"/>
           <text x="14" y="119" font-size="11" fill="${C.amberD}"><tspan font-weight="500">Mass number:</tspan> protons + neutrons. NOT on the periodic table (that's atomic mass).</text>
         </svg>` },
-      { title: "Bond types", body: "Ionic: metal + nonmetal, transfer electrons. Polar covalent: 2 nonmetals, ΔEN 0.5–1.9. Nonpolar covalent: identical atoms or ΔEN < 0.5. Quick ID without EN values: metal + nonmetal = ionic. Two of the same element = nonpolar covalent. Two different nonmetals = probably polar covalent.",
+      { title: "Bond types", body: "Ionic: metal + nonmetal, transfer electrons.\nPolar covalent: 2 nonmetals, ΔEN 0.5–1.9.\nNonpolar covalent: identical atoms or ΔEN < 0.5.\n\nQuick ID without EN values:\nMetal + nonmetal = ionic.\nTwo of the same element = nonpolar covalent.\nTwo different nonmetals = probably polar covalent.",
         svg: `<svg viewBox="0 0 540 70" xmlns="http://www.w3.org/2000/svg">
           <rect x="0" y="0" width="160" height="60" rx="8" fill="${C.coralL}" stroke="${C.coral}" stroke-width="1"/>
           <text x="80" y="22" text-anchor="middle" font-size="11" font-weight="600" fill="${C.coralD}">Ionic</text>
@@ -41,14 +41,14 @@ const SECTIONS = [
           <text x="460" y="38" text-anchor="middle" font-size="9" fill="${C.greenD}">ΔEN < 0.5</text>
           <text x="460" y="52" text-anchor="middle" font-size="9" fill="${C.greenD}">same element</text>
         </svg>` },
-      { title: "Sig figs quick rules", body: "All nonzero digits count. Zeros between nonzero digits count. Leading zeros never count. Trailing zeros count only if there's a decimal point. 0.30 g = 2 sig figs. 300 = 1 sig fig. 300. = 3 sig figs. In multiplication/division: answer has fewest sig figs of inputs. In addition/subtraction: answer has fewest decimal places of inputs.", svg: null },
-      { title: "nm ↔ m conversion", body: "1 nm = 1 × 10⁻⁹ m. Multiply nm by 10⁻⁹ to get meters. To go the other way, divide m by 10⁻⁹ (or multiply by 10⁹). Always convert to meters before plugging into E = hc/λ since c is in m/s.", svg: null },
+      { title: "Sig figs quick rules", body: "All nonzero digits count.\nZeros between nonzero digits count.\nLeading zeros never count.\nTrailing zeros count only if there's a decimal point.\n\n0.30 g = 2 sig figs.\n300 = 1 sig fig.\n300. = 3 sig figs.\n\nMultiplication/division: answer has fewest sig figs of inputs.\nAddition/subtraction: answer has fewest decimal places of inputs.", svg: null },
+      { title: "nm ↔ m conversion", body: "1 nm = 1 × 10⁻⁹ m.\nMultiply nm by 10⁻⁹ to get meters.\nDivide m by 10⁻⁹ (or multiply by 10⁹) to go the other way.\n\nAlways convert to meters before plugging into E = hc/λ since c is in m/s.", svg: null },
     ],
   },
   {
     title: "Energy Equations & Quantum Numbers",
     entries: [
-      { title: "E = hν and E = hc/λ", body: "h = 6.626 × 10⁻³⁴ J·s. c = 3.00 × 10⁸ m/s. λ must be in meters. These give energy of a single photon. Higher frequency = higher energy. Shorter wavelength = higher energy.",
+      { title: "E = hν and E = hc/λ", body: "h = 6.626 × 10⁻³⁴ J·s.\nc = 3.00 × 10⁸ m/s.\nλ must be in meters.\n\nThese give energy of a single photon.\nHigher frequency = higher energy.\nShorter wavelength = higher energy.",
         svg: `<svg viewBox="0 0 540 50" xmlns="http://www.w3.org/2000/svg">
           <rect x="0" y="0" width="250" height="44" rx="8" fill="${C.purpleL}" stroke="${C.purple}" stroke-width="1"/>
           <text x="125" y="28" text-anchor="middle" font-size="16" font-weight="600" fill="${C.purpleD}">E = hν = hc / λ</text>
@@ -56,21 +56,21 @@ const SECTIONS = [
           <text x="290" y="32" font-size="10" fill="${C.muted}">c = 3.00 × 10⁸ m/s</text>
           <text x="290" y="48" font-size="10" fill="${C.muted}">λ must be in meters!</text>
         </svg>` },
-      { title: "Bohr equation: ΔE = Rₕ(1/nᵢ² − 1/nf²)", body: "Rₕ = 2.18 × 10⁻¹⁸ J. Absorption: nf > nᵢ → ΔE is positive (gained energy). Emission: nf < nᵢ → ΔE is negative (released energy). The signs tell you what's happening: positive = photon absorbed, negative = photon emitted.",
+      { title: "Bohr equation: ΔE = Rₕ(1/nᵢ² − 1/nf²)", body: "Rₕ = 2.18 × 10⁻¹⁸ J.\n\nAbsorption: nf > nᵢ → ΔE is positive (gained energy).\nEmission: nf < nᵢ → ΔE is negative (released energy).\n\nPositive = photon absorbed.\nNegative = photon emitted.",
         svg: `<svg viewBox="0 0 540 60" xmlns="http://www.w3.org/2000/svg">
           <rect x="0" y="0" width="540" height="26" rx="5" fill="${C.greenL}" stroke="${C.green}" stroke-width="0.5"/>
           <text x="14" y="18" font-size="11" fill="${C.greenD}"><tspan font-weight="600">Absorption:</tspan> n=1 → n=3. nᵢ=1, nf=3. ΔE = Rₕ(1/1 − 1/9) = positive → photon IN</text>
           <rect x="0" y="32" width="540" height="26" rx="5" fill="${C.coralL}" stroke="${C.coral}" stroke-width="0.5"/>
           <text x="14" y="50" font-size="11" fill="${C.coralD}"><tspan font-weight="600">Emission:</tspan> n=3 → n=1. nᵢ=3, nf=1. ΔE = Rₕ(1/9 − 1/1) = negative → photon OUT</text>
         </svg>` },
-      { title: "Four quantum numbers", body: "n = principal (shell, 1,2,3…). l = angular momentum (0 to n−1: s=0, p=1, d=2, f=3). mₗ = magnetic (−l to +l, gives specific orbital). mₛ = spin (+½ or −½). No two electrons can share all four numbers (Pauli).", svg: null },
-      { title: "Subshell availability: d = n−1, f = n−2", body: "d orbitals first appear at n=3 (3d), but fill starting in period 4 (after 4s). f orbitals first appear at n=4 (4f), but fill starting in period 6 (after 6s). This is the n-lag rule: the orbital exists at shell n, but it fills in period n+1 (for d) or n+2 (for f).", svg: null },
+      { title: "Four quantum numbers", body: "n = principal (shell, 1, 2, 3…).\nl = angular momentum (0 to n−1: s=0, p=1, d=2, f=3).\nmₗ = magnetic (−l to +l, gives specific orbital).\nmₛ = spin (+½ or −½).\n\nNo two electrons can share all four numbers (Pauli).", svg: null },
+      { title: "Subshell availability: d = n−1, f = n−2", body: "d orbitals first appear at n=3 (3d), but fill starting in period 4 (after 4s).\nf orbitals first appear at n=4 (4f), but fill starting in period 6 (after 6s).\n\nThe n-lag rule: the orbital exists at shell n, but fills in period n+1 (for d) or n+2 (for f).", svg: null },
     ],
   },
   {
     title: "Electron Configuration & Periodic Table",
     entries: [
-      { title: "Reading the periodic table = writing the config", body: "The table IS the filling order. Read left→right, top→bottom: s-block (2 cols) → d-block (10 cols) → p-block (6 cols). f-block (14 cols, periods 6–7). Each block tells you what orbital type is filling.",
+      { title: "Reading the periodic table = writing the config", body: "The table IS the filling order. Read left→right, top→bottom:\ns-block (2 cols) → d-block (10 cols) → p-block (6 cols).\nf-block (14 cols, periods 6–7).\n\nEach block tells you what orbital type is filling.",
         svg: `<svg viewBox="0 0 560 370" xmlns="http://www.w3.org/2000/svg">
           <text x="30" y="14" font-size="10" font-weight="500" fill="${C.purple}">● s-block</text>
           <text x="100" y="14" font-size="10" font-weight="500" fill="${C.green}">● p-block</text>
@@ -137,7 +137,7 @@ const SECTIONS = [
 
           <text x="280" y="362" text-anchor="middle" font-size="9" fill="${C.muted}">Example: Pb (Z=82, period 6) → [Xe] 6s² 4f¹⁴ 5d¹⁰ 6p²</text>
         </svg>` },
-      { title: "Anomalous configs: Cr, Cu, Au", body: "Half-filled and fully-filled d subshells are extra stable. One electron promotes from s to d to achieve this. Cr: [Ar]4s¹3d⁵ (not 4s²3d⁴). Cu: [Ar]4s¹3d¹⁰ (not 4s²3d⁹). Au: [Xe]6s¹4f¹⁴5d¹⁰ (same d¹⁰ idea as Cu). W does NOT do this — don't assume all period 6 elements follow the pattern.",
+      { title: "Anomalous configs: Cr, Cu, Au", body: "Half-filled and fully-filled d subshells are extra stable. One electron promotes from s to d.\n\nCr: [Ar]4s¹3d⁵ (not 4s²3d⁴).\nCu: [Ar]4s¹3d¹⁰ (not 4s²3d⁹).\nAu: [Xe]6s¹4f¹⁴5d¹⁰ (same d¹⁰ idea as Cu).\n\nW does NOT do this — don't assume all period 6 elements follow the pattern.",
         svg: `<svg viewBox="0 0 540 120" xmlns="http://www.w3.org/2000/svg">
           <text x="270" y="12" text-anchor="middle" font-size="9" fill="${C.muted}">Expected → actual (s donates 1e⁻ to complete d)</text>
           <rect x="0" y="20" width="540" height="28" rx="6" fill="${C.amberL}" stroke="${C.amber}" stroke-width="0.5"/>
@@ -150,13 +150,13 @@ const SECTIONS = [
           <text x="14" y="100" font-size="10" font-weight="500" fill="${C.coralD}">Au (Z=79): expect [Xe] 6s² 4f¹⁴ 5d⁹</text>
           <text x="14" y="112" font-size="10" fill="${C.coralD}">Actual: <tspan font-weight="600">[Xe] 6s¹ 4f¹⁴ 5d¹⁰</tspan> — same d¹⁰ as Cu</text>
         </svg>` },
-      { title: "Ion configs: electrons leave 4s before 3d", body: "When forming a cation, remove electrons from the highest n first (4s before 3d). Mn (Z=25): [Ar]4s²3d⁵. Mn²⁺: [Ar]3d⁵ — the two 4s electrons leave first, d stays untouched. This is the opposite of the filling order!", svg: null },
+      { title: "Ion configs: electrons leave 4s before 3d", body: "When forming a cation, remove electrons from the highest n first (4s before 3d).\n\nMn (Z=25): [Ar]4s²3d⁵.\nMn²⁺: [Ar]3d⁵ — the two 4s electrons leave first, d stays untouched.\n\nThis is the opposite of the filling order!", svg: null },
     ],
   },
   {
     title: "Periodic Trends",
     entries: [
-      { title: "Atomic radius", body: "Increases going DOWN a group (more shells). Decreases going RIGHT across a period (more protons pulling electrons in, same shell).",
+      { title: "Atomic radius", body: "Increases going DOWN a group (more shells).\nDecreases going RIGHT across a period (more protons pulling electrons in, same shell).",
         svg: `<svg viewBox="0 0 540 100" xmlns="http://www.w3.org/2000/svg">
           <rect x="100" y="10" width="340" height="80" rx="8" fill="${C.blueL}" stroke="${C.blue}" stroke-width="0.5"/>
           <text x="270" y="36" text-anchor="middle" font-size="11" fill="${C.blueD}" font-weight="500">Atomic Radius</text>
@@ -165,8 +165,8 @@ const SECTIONS = [
           <text x="50" y="56" text-anchor="middle" font-size="18" fill="${C.blue}">→</text>
           <text x="490" y="56" text-anchor="middle" font-size="9" fill="${C.muted}">Fr = biggest</text>
         </svg>` },
-      { title: "Electronegativity trend", body: "Increases going UP and to the RIGHT. Fluorine is most electronegative (3.98). Francium is least. Same logic as ionization energy. Why: smaller atoms hold onto electrons more tightly.", svg: null },
-      { title: "Reactivity: metals vs nonmetals", body: "Metals: most reactive at bottom-left (Fr, Cs). They LOSE electrons easily — more shells = easier to lose outermost e⁻. Nonmetals: most reactive at top-right (F). They GAIN electrons easily — small atom with strong pull. Cs + water → violent explosion (loses 1e⁻ instantly). F + water → HF + O₂ (rips electrons from oxygen).", svg: null },
+      { title: "Electronegativity trend", body: "Increases going UP and to the RIGHT.\nFluorine is most electronegative (3.98). Francium is least.\nSame logic as ionization energy.\n\nWhy: smaller atoms hold onto electrons more tightly.", svg: null },
+      { title: "Reactivity: metals vs nonmetals", body: "Metals: most reactive at bottom-left (Fr, Cs).\nThey LOSE electrons easily — more shells = easier to lose outermost e⁻.\n\nNonmetals: most reactive at top-right (F).\nThey GAIN electrons easily — small atom with strong pull.\n\nCs + water → violent explosion (loses 1e⁻ instantly).\nF + water → HF + O₂ (rips electrons from oxygen).", svg: null },
     ],
   },
   {
@@ -203,15 +203,15 @@ const SECTIONS = [
           <text x="40" y="240" font-size="10" fill="${C.blueD}">If central atom lacks octet, convert lone pairs to double/triple bonds.</text>
           <text x="40" y="252" font-size="9" fill="${C.blueD}">(This is how N₂ gets its triple bond — not enough e⁻ with singles only)</text>
         </svg>` },
-      { title: "Ion electron counting", body: "Cation (e.g. NH₄⁺): subtract 1e⁻ per positive charge. Anion (e.g. CO₃²⁻): add 1e⁻ per negative charge. This changes the total at step 1 — everything else proceeds the same.", svg: null },
-      { title: "Lone pairs vs bonding pairs", body: "Bonding pair = shared between 2 atoms (a line in the structure). Lone pair = belongs to 1 atom (dots). Both count as electron groups for VSEPR, but lone pairs take up more space → they squeeze bond angles down.", svg: null },
-      { title: "B and Be exceptions", body: "Boron is stable with 6 electrons (3 bonds, no lone pairs). Beryllium is stable with 4 electrons (2 bonds). They don't need a full octet. Don't force double bonds onto B or Be just to reach 8.", svg: null },
+      { title: "Ion electron counting", body: "Cation (e.g. NH₄⁺): subtract 1e⁻ per positive charge.\nAnion (e.g. CO₃²⁻): add 1e⁻ per negative charge.\n\nThis changes the total at step 1 — everything else proceeds the same.", svg: null },
+      { title: "Lone pairs vs bonding pairs", body: "Bonding pair = shared between 2 atoms (a line in the structure).\nLone pair = belongs to 1 atom (dots).\n\nBoth count as electron groups for VSEPR, but lone pairs take up more space → they squeeze bond angles down.", svg: null },
+      { title: "B and Be exceptions", body: "Boron is stable with 6 electrons (3 bonds, no lone pairs).\nBeryllium is stable with 4 electrons (2 bonds).\n\nThey don't need a full octet. Don't force double bonds onto B or Be just to reach 8.", svg: null },
     ],
   },
   {
     title: "VSEPR, Shapes & Hybridization",
     entries: [
-      { title: "Drawing conventions", body: "Solid line (—) = bond in the plane of the page. Wedge (▸) = bond coming toward you, out of the page. Dash (┆) = bond going away from you, into the page. Lone pairs shown as dots. These conventions show the 3D arrangement on a 2D page.",
+      { title: "Drawing conventions", body: "Solid line (—) = bond in the plane of the page.\nWedge (▸) = bond coming toward you, out of the page.\nDash (┆) = bond going away from you, into the page.\nLone pairs shown as dots.\n\nThese conventions show the 3D arrangement on a 2D page.",
         svg: `<svg viewBox="0 0 540 60" xmlns="http://www.w3.org/2000/svg">
           <line x1="30" y1="30" x2="130" y2="30" stroke="${C.text}" stroke-width="2.5"/>
           <text x="80" y="54" text-anchor="middle" font-size="10" fill="${C.muted}">in plane</text>
@@ -222,15 +222,39 @@ const SECTIONS = [
           <line x1="370" y1="38" x2="470" y2="38" stroke="${C.text}" stroke-width="1.5" stroke-dasharray="6,4"/>
           <text x="420" y="54" text-anchor="middle" font-size="10" fill="${C.muted}">away from you</text>
         </svg>` },
-      { title: "Angle memory tricks", body: "2 groups → 360/2 = 180°. 3 groups → 360/3 = 120°. 4 groups → ~109.5° (memorize this one). 5 groups → equatorial 120° + axial 90°. 6 groups → all 90°. Each lone pair squeezes angles down ~2-3° from ideal.", svg: null },
-      { title: "Mistake I made: PCl₃ is NOT bent", body: "Called it bent but bent = 2 bonds + 2 LP. PCl₃ has 3 bonds + 1 LP = 4 groups = trigonal pyramidal. Always find parent geometry FIRST (total groups), then subtract lone pairs.", svg: null },
-      { title: "What hybridization does", body: "Atomic orbitals mix to form new, equivalent hybrid orbitals. The superscript counts how many of each type combined (sp³ = 1 s + 3 p = 4 hybrid orbitals). 2 groups = sp. 3 groups = sp². 4 groups = sp³. Just count groups → that's the hybridization.", svg: null },
+      { title: "Angle memory tricks", body: "2 groups → 360/2 = 180°.\n3 groups → 360/3 = 120°.\n4 groups → ~109.5° (memorize this one).\n5 groups → equatorial 120° + axial 90°.\n6 groups → all 90°.\n\nEach lone pair squeezes angles down ~2-3° from ideal.", svg: null },
+      { title: "Mistake I made: PCl₃ is NOT bent", body: "Called it bent but bent = 2 bonds + 2 LP.\nPCl₃ has 3 bonds + 1 LP = 4 groups = trigonal pyramidal.\n\nAlways find parent geometry FIRST (total groups), then subtract lone pairs.", svg: null },
+      { title: "What hybridization does", body: "Atomic orbitals mix to form new, equivalent hybrid orbitals.\nThe superscript counts how many of each type combined (sp³ = 1 s + 3 p = 4 hybrid orbitals).\n\n2 groups = sp.\n3 groups = sp².\n4 groups = sp³.\n\nJust count groups → that's the hybridization.", svg: null },
     ],
   },
   {
     title: "IMFs & Solubility",
     entries: [
-      { title: "IMF strength ladder", body: "From weakest to strongest: London dispersion (all molecules) < dipole-dipole (polar molecules) < hydrogen bonding (H bonded to F, O, or N) < ion-dipole (ions in polar solvent) < ionic (ion-ion in crystal). Stronger IMFs → higher boiling point.",
+      { title: "How to classify a compound → its forces → its solubility", body: "Step 1: Metal + nonmetal (or polyatomic ion like NH₄⁺, SO₄²⁻) → ionic.\nStep 2: Nonmetal + nonmetal → covalent → polar or nonpolar?\nStep 3: Draw Lewis structure, find shape. Different elements bonded = polar bonds.\nStep 4: Does the shape cancel them?\n\nSymmetric + all same outer atoms = nonpolar (CO₂, BF₃, CCl₄, SF₆).\nLone pair on central atom OR mixed outer atoms = polar.",
+        svg: `<svg viewBox="0 0 540 240" xmlns="http://www.w3.org/2000/svg">
+          <text x="270" y="14" text-anchor="middle" font-size="10" font-weight="500" fill="${C.muted}">Classify the compound</text>
+          <rect x="170" y="22" width="200" height="30" rx="6" fill="${C.purpleL}" stroke="${C.purple}" stroke-width="1"/>
+          <text x="270" y="42" text-anchor="middle" font-size="10" font-weight="500" fill="${C.purpleD}">What elements are bonded?</text>
+          <line x1="220" y1="52" x2="120" y2="68" stroke="${C.border}" stroke-width="1" stroke-dasharray="3,2"/>
+          <line x1="320" y1="52" x2="420" y2="68" stroke="${C.border}" stroke-width="1" stroke-dasharray="3,2"/>
+          <rect x="20" y="68" width="200" height="30" rx="6" fill="${C.coralL}" stroke="${C.coral}" stroke-width="0.5"/>
+          <text x="120" y="88" text-anchor="middle" font-size="10" font-weight="500" fill="${C.coralD}">Metal + nonmetal → IONIC</text>
+          <rect x="320" y="68" width="200" height="30" rx="6" fill="${C.blueL}" stroke="${C.blue}" stroke-width="0.5"/>
+          <text x="420" y="88" text-anchor="middle" font-size="10" font-weight="500" fill="${C.blueD}">Nonmetal + nonmetal → COVALENT</text>
+          <line x1="420" y1="98" x2="420" y2="112" stroke="${C.border}" stroke-width="1" stroke-dasharray="3,2"/>
+          <rect x="320" y="112" width="200" height="24" rx="6" fill="${C.blueL}" stroke="${C.blue}" stroke-width="0.5"/>
+          <text x="420" y="128" text-anchor="middle" font-size="9" fill="${C.blueD}">Draw Lewis → find shape → polar bonds?</text>
+          <line x1="370" y1="136" x2="270" y2="152" stroke="${C.border}" stroke-width="1" stroke-dasharray="3,2"/>
+          <line x1="470" y1="136" x2="470" y2="152" stroke="${C.border}" stroke-width="1" stroke-dasharray="3,2"/>
+          <rect x="140" y="152" width="200" height="24" rx="6" fill="${C.greenL}" stroke="${C.green}" stroke-width="0.5"/>
+          <text x="240" y="168" text-anchor="middle" font-size="9" font-weight="500" fill="${C.greenD}">Symmetric + same outers → NONPOLAR</text>
+          <rect x="370" y="152" width="160" height="24" rx="6" fill="${C.amberL}" stroke="${C.amber}" stroke-width="0.5"/>
+          <text x="450" y="168" text-anchor="middle" font-size="9" font-weight="500" fill="${C.amberD}">LP or mixed outers → POLAR</text>
+          <text x="270" y="196" text-anchor="middle" font-size="10" font-weight="500" fill="${C.muted}">Forces stack</text>
+          <text x="14" y="214" font-size="9" fill="${C.text}">Everything → London. Polar → + dipole-dipole. H–F/O/N → + H-bonding. Ionic in solution → ion-dipole.</text>
+          <text x="14" y="234" font-size="9" fill="${C.text}">Like dissolves like: ionic/polar → water, methanol. Nonpolar → hexane, toluene, CCl₄.</text>
+        </svg>` },
+      { title: "IMF strength ladder", body: "From weakest to strongest:\nLondon dispersion (all molecules)\n< dipole-dipole (polar molecules)\n< hydrogen bonding (H bonded to F, O, or N)\n< ion-dipole (ions in polar solvent)\n< ionic (ion-ion in crystal).\n\nStronger IMFs → higher boiling point.",
         svg: `<svg viewBox="0 0 540 130" xmlns="http://www.w3.org/2000/svg">
           <rect x="0" y="0" width="100" height="24" rx="4" fill="${C.purpleL}" stroke="${C.purple}" stroke-width="0.5"/>
           <text x="50" y="16" text-anchor="middle" font-size="8" fill="${C.purpleD}" font-weight="500">London disp.</text>
@@ -252,15 +276,15 @@ const SECTIONS = [
           <text x="0" y="96" font-size="9" fill="${C.text}">Ionic: NaCl crystal lattice (1465°C boiling point!).</text>
           <text x="0" y="118" font-size="9" fill="${C.amber}" font-weight="500">Key: boiling point tells you IMF strength. Higher BP = stronger IMFs holding molecules together.</text>
         </svg>` },
-      { title: "Dipole = arrow pointing toward δ−", body: "A dipole is a separation of charge in a bond or molecule. The arrow points from δ+ to δ− (toward the more electronegative atom). If bond dipoles don't cancel (because of molecular geometry), the molecule is polar overall.", svg: null },
-      { title: "Like dissolves like", body: "Polar dissolves polar. Nonpolar dissolves nonpolar. Water (polar) dissolves NaCl (ionic → ion-dipole) and ethanol (polar, H-bonds). Water does NOT dissolve hexane (nonpolar). Acetone (nonpolar) removes nail polish (nonpolar). This is also why oil and water don't mix.", svg: null },
-      { title: "Soap", body: "Soap has a hydrophilic (polar) head and a hydrophobic (nonpolar) tail. The nonpolar tail dissolves in grease/oil. The polar head dissolves in water. This bridges nonpolar dirt into polar water → washes it away. Soap is the exception to 'like dissolves like' — it cheats by being both.", svg: null },
+      { title: "Dipole = arrow pointing toward δ−", body: "A dipole is a separation of charge in a bond or molecule.\nThe arrow points from δ+ to δ− (toward the more electronegative atom).\n\nIf bond dipoles don't cancel (because of molecular geometry), the molecule is polar overall.", svg: null },
+      { title: "Like dissolves like", body: "Polar dissolves polar.\nNonpolar dissolves nonpolar.\n\nWater (polar) dissolves NaCl (ionic → ion-dipole) and ethanol (polar, H-bonds).\nWater does NOT dissolve hexane (nonpolar).\nAcetone (nonpolar) removes nail polish (nonpolar).\n\nThis is also why oil and water don't mix.", svg: null },
+      { title: "Soap", body: "Soap has a hydrophilic (polar) head and a hydrophobic (nonpolar) tail.\nThe nonpolar tail dissolves in grease/oil.\nThe polar head dissolves in water.\n\nThis bridges nonpolar dirt into polar water → washes it away.\nSoap is the exception to 'like dissolves like' — it cheats by being both.", svg: null },
     ],
   },
   {
     title: "Colligative Properties",
     entries: [
-      { title: "Molality and colligative calculations", body: "Molality (m) = moles of solute ÷ kg of solvent. Freezing point depression: ΔTf = i × Kf × m. Boiling point elevation: ΔTb = i × Kb × m. For water: Kf = 1.86, Kb = 0.51. The van 't Hoff factor i = number of particles the solute breaks into. NaCl → i=2 (Na⁺ + Cl⁻). CaCl₂ → i=3 (Ca²⁺ + 2Cl⁻). Glucose → i=1 (doesn't dissociate).",
+      { title: "Molality and colligative calculations", body: "Molality (m) = moles of solute ÷ kg of solvent.\n\nFreezing point depression: ΔTf = Kf × m.\nBoiling point elevation: ΔTb = Kb × m.\nFor water: Kf = 1.86, Kb = 0.51.\n\nNaCl → 2 particles (Na⁺ + Cl⁻).\nCaCl₂ → 3 particles (Ca²⁺ + 2Cl⁻).\nGlucose → 1 particle (doesn't dissociate).",
         svg: `<svg viewBox="0 0 540 80" xmlns="http://www.w3.org/2000/svg">
           <rect x="0" y="0" width="170" height="70" rx="8" fill="${C.blueL}" stroke="${C.blue}" stroke-width="1"/>
           <text x="85" y="20" text-anchor="middle" font-size="10" font-weight="600" fill="${C.blueD}">NaCl → i = 2</text>
@@ -590,7 +614,7 @@ export default function StudyGuide() {
                       borderRadius: 10, padding: "16px 18px",
                     }}>
                       <div style={{ fontSize: 14, fontWeight: 600, color: C.text, marginBottom: 8, fontFamily: "'Newsreader', 'Georgia', serif" }}>{entry.title}</div>
-                      <p style={{ fontSize: 12, color: C.muted, lineHeight: 1.7, margin: 0, fontFamily: "'DM Sans', sans-serif" }}>{entry.body}</p>
+                      <p style={{ fontSize: 12, color: C.muted, lineHeight: 1.7, margin: 0, fontFamily: "'DM Sans', sans-serif", whiteSpace: "pre-line" }}>{entry.body}</p>
                       {entry.svg && (
                         <div style={{ marginTop: 12, overflow: "auto" }} dangerouslySetInnerHTML={{ __html: entry.svg }} />
                       )}
